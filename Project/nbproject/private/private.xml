@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/database/DatabaseConnection.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/model/Transaction.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/service/GameStore.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/payment/BankTransferPayment.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/view/MainForm.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/main/Main.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/payment/PaymentMethod.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/model/User.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/payment/EWalletPayment.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/dao/GameItemDao.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/dao/TransactionDao.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/model/GameItem.java</file>
+            <file>file:/C:/Users/Lenovo%20LOQ/Documents/NetBeansProjects/Project/src/service/TopUpService.java</file>
+        </group>
+    </open-files>
+</project-private>
